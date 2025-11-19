@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pitch Resource Hub</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind for Inter font and some custom colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': '#1E3A8A', // Dark Blue
+                        'secondary': '#3B82F6', // Lighter Blue
+                        'accent': '#FDE047', // Yellow Accent
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for card hover and focus effects */
+        .resource-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+        }
+        .resource-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans min-h-screen p-4 sm:p-8">
+
+    <div class="max-w-4xl mx-auto">
+
+        <!-- Header -->
+        <header class="text-center mb-10 p-6 bg-white rounded-xl shadow-lg">
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-primary">Pitch Resource Hub</h1>
+            <p class="text-lg text-gray-600 mt-2">Essential links and insights for crafting your winning pitch.</p>
+        </header>
+
+        <!-- Resources Grid -->
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-2">
+
+            <!-- Resource 1 -->
+            <a href="https://drive.google.com/file/d/1ruFTIiUpjxesUsuOjVWiSumLMCJm3UI1/view?usp=sharing" target="_blank" class="block resource-card bg-white p-6 rounded-xl border border-primary hover:border-accent hover:ring-2 hover:ring-accent focus:outline-none focus:ring-4 focus:ring-secondary">
+                <div class="flex items-center space-x-4">
+                    <span class="text-3xl text-secondary">&#128193;</span>
+                    <div>
+                        <h2 class="text-xl font-bold text-gray-900">How to Pitch - Resource 1</h2>
+                        <p class="text-sm text-gray-500 mt-1">Direct link to the Google Drive document.</p>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Resource 2 (Search Result) -->
+            <a href="https://www.ycombinator.com/library/2u-how-to-build-your-seed-round-pitch-deck" target="_blank" class="block resource-card bg-white p-6 rounded-xl border border-primary hover:border-accent hover:ring-2 hover:ring-accent focus:outline-none focus:ring-4 focus:ring-secondary">
+                <div class="flex items-center space-x-4">
+                    <span class="text-3xl text-secondary">&#128203;</span>
+                    <div>
+                        <h2 class="text-xl font-bold text-gray-900">How to Make a Pitch Deck That Gets Funded (Step-by-Step)</h2>
+                        <p class="text-sm text-gray-500 mt-1">Guide on structuring a compelling seed round pitch deck (Y Combinator).</p>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Resource 3 (Search Result) -->
+            <a href="https://sharktankrecap.com/shark-tank-blueland-update-season-11/" target="_blank" class="block resource-card bg-white p-6 rounded-xl border border-primary hover:border-accent hover:ring-2 hover:ring-accent focus:outline-none focus:ring-4 focus:ring-secondary">
+                <div class="flex items-center space-x-4">
+                    <span class="text-3xl text-secondary">&#128033;</span>
+                    <div>
+                        <h2 class="text-xl font-bold text-gray-900">Shark Tank Blue Land - $270k to $50m</h2>
+                        <p class="text-sm text-gray-500 mt-1">Analysis on their investment vs. PR strategy and post-show growth.</p>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Resource 4 (YouTube Short) -->
+            <a href="https://youtube.com/shorts/p65-3IFFk40?si=9Kcr91VhcTTjE1YJ" target="_blank" class="block resource-card bg-white p-6 rounded-xl border border-primary hover:border-accent hover:ring-2 hover:ring-accent focus:outline-none focus:ring-4 focus:ring-secondary">
+                <div class="flex items-center space-x-4">
+                    <span class="text-3xl text-secondary">&#128250;</span>
+                    <div>
+                        <h2 class="text-xl font-bold text-gray-900">Video Resource 4 (YouTube Short)</h2>
+                        <p class="text-sm text-gray-500 mt-1">Direct link to the short video resource on pitching.</p>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Resource 5 (YouTube Video) -->
+            <a href="https://youtu.be/VCVRgpSPSVQ?si=xTbWyPuwfqOgX3EK" target="_blank" class="block resource-card bg-white p-6 rounded-xl border border-primary hover:border-accent hover:ring-2 hover:ring-accent focus:outline-none focus:ring-4 focus:ring-secondary">
+                <div class="flex items-center space-x-4">
+                    <span class="text-3xl text-secondary">&#127916;</span>
+                    <div>
+                        <h2 class="text-xl font-bold text-gray-900">Video Resource 5 (YouTube Video)</h2>
+                        <p class="text-sm text-gray-500 mt-1">Direct link to the longer video resource on pitching.</p>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Placeholder Card for Aesthetics (Optional) -->
+             <div class="block bg-gray-100 p-6 rounded-xl border border-dashed border-gray-300 text-center flex items-center justify-center">
+                <p class="text-gray-500 font-medium">Add more resources here!</p>
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <footer class="mt-10 pt-6 text-center text-gray-400 border-t border-gray-200">
+            <p>&copy; 2025 Pitching Essentials Collection</p>
+        </footer>
+
+    </div>
+
+    <!-- JavaScript to ensure external links open in new tabs for safety -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('a[href^="http"]').forEach(link => {
+                link.setAttribute('target', '_blank');
+                link.setAttribute('rel', 'noopener noreferrer');
+            });
+        });
+    </script>
+</body>
+</html>
